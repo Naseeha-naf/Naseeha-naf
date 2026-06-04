@@ -1,16 +1,41 @@
-## Hi there 👋
+# 🚀 Hi, I'm Naseeha Nafrin NM
 
-<!--
-**Naseeha-naf/Naseeha-naf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Aspiring Software Developer | DSA Learner | Web Development Enthusiast
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+- 🎓 Computer Science Student  
+- 💡 Learning Data Structures & Algorithms  
+- 🌐 Exploring Web Development & AI ideas  
+- 🚀 Building real-world projects step by step  
+- 🎯 Goal: Become a strong Full Stack Developer  
+
+---
+
+## ⚒️ Tech Stack
+- 💻 Java, C, JavaScript  
+- 🌐 HTML, CSS  
+- 🧠 DSA (Arrays, Strings, Sliding Window, Hashing)  
+- 🛠 Git & GitHub  
+
+---
+
+## 🚀 Current Focus
+- Solving LeetCode daily  
+- Improving problem-solving skills  
+- Building mini projects  
+- Learning Full Stack Development  
+
+---
+
+## 📌 Featured Projects
+- 🔹 DSA Practice  
+- 🔹 Move Zeroes / Two Sum  
+- 🔹 FlowSync (Upcoming 🚀)  
+- 🔹 Women Safety App Idea  
+
+---
+
+## 🤝 Let's Connect
+- Open to collaboration and learning 🚀  
