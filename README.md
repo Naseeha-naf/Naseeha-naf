@@ -20,7 +20,13 @@
 - 🛠 Git & GitHub  
 
 ---
+💼 Experience
+🚀 Built multiple mini projects using Java and Web Development basics
+💻 Worked on improving problem-solving skills using Arrays, Strings, and Sliding Window
+🌐 Developing real-world project ideas like FlowSync and Women Safety App
+🔧 Actively practicing Git & GitHub for version control and collaboration
 
+---
 ## 🚀 Current Focus
 - Solving LeetCode daily  
 - Improving problem-solving skills  
@@ -30,11 +36,12 @@
 ---
 
 ## 📌 Featured Projects
-- 🔹 DSA Practice  
-- 🔹 Move Zeroes / Two Sum  
-- 🔹 FlowSync (Upcoming 🚀)  
-- 🔹 Women Safety App Idea  
-
+- 🔹 Waste-Wise AI
+-  🔹Smart Eye Care
+-  🔹AI_Persnalized_Learning_Platform    
+- 🔹 DSA Practice
+- 🔹 Move Zeroes / Two Sum   
+- 🔹 FlowSync (Upcoming 🚀)
 ---
 
 ## 🤝 Let's Connect
