@@ -1,48 +1,37 @@
-# 🚀 Hi, I'm Naseeha Nafrin NM
+# Hi, I'm Naseeha Nafrin NM 👋
 
-### 💻 Aspiring Software Developer | DSA Learner | Web Development Enthusiast
+I'm an Information Technology undergraduate at Kumaraguru College of Technology, working towards software engineering internships for the 2028 graduating batch.
 
----
+## 🎯 Engineering Focus
 
-## 🧠 About Me
-- 🎓 Computer Science Student  
-- 💡 Learning Data Structures & Algorithms  
-- 🌐 Exploring Web Development & AI ideas  
-- 🚀 Building real-world projects step by step  
-- 🎯 Goal: Become a strong Full Stack Developer  
+- Java and data structures & algorithms
+- Backend development with Spring Boot and REST APIs
+- SQL, database design and transactions
+- Automated testing, debugging and API reliability
+- AI integration into useful, reliable applications
+- Git, GitHub and collaborative development
 
----
+## 🔨 Selected Work
 
-## ⚒️ Tech Stack
-- 💻 Java, C, JavaScript  
-- 🌐 HTML, CSS  
-- 🧠 DSA (Arrays, Strings, Sliding Window, Hashing)  
-- 🛠 Git & GitHub  
+### Goal2Opportunity AI
+A goal-first student opportunity discovery project exploring eligibility constraints, explainable ranking and AI-assisted search.
 
----
-💼 Experience
-🚀 Built multiple mini projects using Java and Web Development basics
-💻 Worked on improving problem-solving skills using Arrays, Strings, and Sliding Window
-🌐 Developing real-world project ideas like FlowSync and Women Safety App
-🔧 Actively practicing Git & GitHub for version control and collaboration
+[View repository](https://github.com/Naseeha-naf/Goal2Opportnunity)
 
----
-## 🚀 Current Focus
-- Solving LeetCode daily  
-- Improving problem-solving skills  
-- Building mini projects  
-- Learning Full Stack Development  
+### Java DSA Practice
+A record of my Java problem-solving practice, with a focus on understanding the approach, complexity and edge cases.
 
----
+[View repository](https://github.com/Naseeha-naf/dsa-solutions)
 
-## 📌 Featured Projects
-- 🔹 Waste-Wise AI
--  🔹Smart Eye Care
--  🔹AI_Persnalized_Learning_Platform    
-- 🔹 DSA Practice
-- 🔹 Move Zeroes / Two Sum   
-- 🔹 FlowSync (Upcoming 🚀)
----
+### Drift-Trace
+An image-localisation project involving image processing, candidate matching and evaluation.
 
-## 🤝 Let's Connect
-- Open to collaboration and learning 🚀  
+[View repository](https://github.com/Naseeha-naf/Drift-Trace)
+
+## 🌱 Current Learning
+
+I'm building my Java backend foundations through hands-on coding, API development, testing and genuine open-source exploration. I aim to understand the code I write and verify changes before presenting them as completed work.
+
+## 🤝 Collaboration
+
+Interested in meaningful software engineering projects, backend systems and open-source collaboration.
