@@ -1,37 +1,40 @@
-# Hi, I'm Naseeha Nafrin NM 👋
+# Hi, I'm Naseeha Nafrin NM
 
-I'm an Information Technology undergraduate at Kumaraguru College of Technology, working towards software engineering internships for the 2028 graduating batch.
+Information Technology undergraduate at Kumaraguru College of Technology, graduating in 2028.
 
-## 🎯 Engineering Focus
+I'm working towards becoming a **Backend Software Engineer**, with a focus on Java, database systems and AI-integrated applications.
 
-- Java and data structures & algorithms
-- Backend development with Spring Boot and REST APIs
-- SQL, database design and transactions
-- Automated testing, debugging and API reliability
-- AI integration into useful, reliable applications
-- Git, GitHub and collaborative development
+## Engineering Focus
 
-## 🔨 Selected Work
+- **Programming:** Java, Data Structures and Algorithms
+- **Backend:** Spring Boot, REST API development
+- **Databases:** SQL, relational database design and transaction fundamentals
+- **Engineering Practices:** Unit testing, debugging, error handling and Git
+- **AI Integration:** Exploring LLM-powered applications and backend AI workflows
+
+## Selected Projects
 
 ### Goal2Opportunity AI
 A goal-first student opportunity discovery project exploring eligibility constraints, explainable ranking and AI-assisted search.
 
-[View repository](https://github.com/Naseeha-naf/Goal2Opportnunity)
+[View Repository](https://github.com/Naseeha-naf/Goal2Opportnunity)
 
 ### Java DSA Practice
-A record of my Java problem-solving practice, with a focus on understanding the approach, complexity and edge cases.
+A collection of Java problem-solving exercises focused on algorithmic reasoning, complexity analysis and edge cases.
 
-[View repository](https://github.com/Naseeha-naf/dsa-solutions)
+[View Repository](https://github.com/Naseeha-naf/dsa-solutions)
 
 ### Drift-Trace
 An image-localisation project involving image processing, candidate matching and evaluation.
 
-[View repository](https://github.com/Naseeha-naf/Drift-Trace)
+[View Repository](https://github.com/Naseeha-naf/Drift-Trace)
 
-## 🌱 Current Learning
+## Current Engineering Journey
 
-I'm building my Java backend foundations through hands-on coding, API development, testing and genuine open-source exploration. I aim to understand the code I write and verify changes before presenting them as completed work.
+Strengthening my Java backend skills through hands-on implementation, database concepts, API development, testing and code review.
 
-## 🤝 Collaboration
+I'm also exploring open-source projects to learn how real-world software is structured, tested, reviewed and maintained.
 
-Interested in meaningful software engineering projects, backend systems and open-source collaboration.
+## Collaboration
+
+Interested in contributing to Java backend systems, database engineering and AI-integrated software projects.
