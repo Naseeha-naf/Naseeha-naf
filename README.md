@@ -1,6 +1,6 @@
 # Hi, I'm Naseeha Nafrin NM
 
-Information Technology undergraduate at Kumaraguru College of Technology, graduating in 2028.
+Information Technology undergraduate at Kumaraguru College of Technology, graduating in 2028
 
 I'm working towards becoming a **Backend Software Engineer**, with a focus on Java, database systems and AI-integrated applications.
 
