@@ -7,7 +7,7 @@ I'm working towards becoming a **Backend Software Engineer**, with a focus on Ja
 ## Engineering Focus
 
 - **Programming:** Java, Data Structures and Algorithms
-- **Backend:** Spring Boot, REST API developmenrt
+- **Backend:** Spring Boot, REST API development
 - **Databases:** SQL, relational database design and transaction fundamentals
 - **Engineering Practices:** Unit testing, debugging, error handling and Git
 - **AI Integration:** Exploring LLM-powered applications and backend AI workflows
